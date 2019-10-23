@@ -14,6 +14,7 @@
 
 `const pg = require('pg')`
 
+
 `// envirornmental variables`
 
 `const app = express();`
@@ -29,14 +30,13 @@
 `client.on('error', err => console.error(err));`
 
 
-
-
 `// routes`
 
 `app.get('/', request, response) => {`
 
 `response.status(200).send('connected');`
 `})`
+
 
 `// error handlers`
 
@@ -53,6 +53,7 @@
 `}`
 
 `}`
+
 
 `//turn on server`
 
