@@ -1,0 +1,1 @@
+You could use the superhero and villains api from the games and comics section to make an interactive magic the gathering or pokemon type of game. You could pick superheros or villains to form a team and the battle against the computer or your friends.
